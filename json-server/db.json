@@ -1,0 +1,30 @@
+{
+  "stats": [
+    {
+      "label": "Todo",
+      "value": 4
+    },
+    {
+      "label": "In Progress",
+      "value": 2
+    },
+    {
+      "label": "Done",
+      "value": 7
+    }
+  ],
+  "categories": [
+    {
+      "name": "Frontend",
+      "count": 5
+    },
+    {
+      "name": "Backend",
+      "count": 4
+    },
+    {
+      "name": "DevOps",
+      "count": 2
+    }
+  ]
+}
