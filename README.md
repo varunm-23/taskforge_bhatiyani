@@ -84,45 +84,6 @@ VITE_JSON_SERVER_URL=http://localhost:4000
 
 ---
 
-## Deployment Steps (Suggested)
-
-### A) Backend → **Heroku**
-1. Create a new Heroku app.
-2. Set buildpacks automatically (Python). Ensure `runtime.txt` is present.
-3. Deploy from GitHub repo or push via Heroku CLI.
-4. After deploy, open the app (e.g., `https://your-heroku-app.herokuapp.com/docs`).
-
-### B) JSON Server → **Render**
-1. Push this repo to GitHub.
-2. In Render, create a **Web Service**, source = your GitHub repo, **Root Directory** = `json-server`.
-3. Set **Start Command** to `npm start`.
-4. On deploy success, note the live URL (e.g., `https://taskforge-json.onrender.com`).
-
-### C) Frontend → **Vercel**
-1. Import GitHub repo to Vercel.
-2. Set **Root Directory** = `frontend`.
-3. **Framework Preset** = Vite.
-4. **Build Command** = `npm run build`. **Output directory** = `dist`.
-5. **Environment Variables**:
-   - `VITE_API_URL = <your-backend-live-url>`
-   - `VITE_JSON_SERVER_URL = <your-json-server-live-url>`
-6. Deploy and share the frontend live URL.
-
----
-
-## API (FastAPI)
-
-Base URL: `/`
-
-- `GET /health` → Health check.
-- `GET /tasks` → List all tasks.
-- `POST /tasks` → Create task.
-- `GET /tasks/{task_id}` → Get task by id.
-- `PUT /tasks/{task_id}` → Update task by id.
-- `DELETE /tasks/{task_id}` → Delete task by id.
-
----
-
 ## Submission Checklist
 
 - [x] React with MUI
@@ -139,15 +100,6 @@ Base URL: `/`
 
 ---
 
-## Suggested Clean Commit History
-
-- `chore: scaffold vite + ts + mui`
-- `feat(api): fastapi models and CRUD`
-- `feat(frontend): task list + create form`
-- `feat(frontend): dashboard with chart.js`
-- `chore(json): add json-server and data`
-- `feat: env wiring + ci tweaks`
-- `docs: add README and prompts`
-- `fix: polish styles and comments`
-
-Good luck! 🎯
+Live URLs
+Frontend - https://taskforge-bhatiyani-frontend.vercel.app
+Backend - https://taskforge-bhatiyani-backend.herokuapp.com
