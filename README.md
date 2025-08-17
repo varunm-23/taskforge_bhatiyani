@@ -43,6 +43,7 @@ taskforge_bhatiyani/
 ```
 
 ## How to Run Locally
+
 ### 1) Backend (FastAPI)
 ```bash
 cd backend
@@ -74,13 +75,10 @@ Frontend runs on `http://localhost:5173` by default.
 
 ## Environment Variables (Frontend)
 Create `frontend/.env` (copy from `.env.example`) and set these:
-
 ```
 VITE_API_URL=http://localhost:8000
 VITE_JSON_SERVER_URL=http://localhost:4000
 ```
-
----
 
 ## Submission Checklist
 - [x] React with MUI
